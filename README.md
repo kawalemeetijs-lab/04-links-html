@@ -1,2 +1,8 @@
 # 04-links-html
-&lt;p>This is a link to &lt;a href="https://www.google.com" target="_blank">Google&lt;/a>.&lt;/p>  &lt;p>This is a link to &lt;a href="https://github.com" target="_blank">GitHub&lt;/a>.&lt;/p>  &lt;p>This is a link to &lt;a href="02-headings.html">My Headings Page&lt;/a> (internal link).&lt;/p>&lt;p>This is a link to &lt;a href="03-paragraph.html">My Paragraph Page&lt;/a> (internal link).&lt;/p>
+<p>This is a link to <a href="https://www.google.com" target="_blank">Google</a>.</p>
+
+<p>This is a link to <a href="https://github.com" target="_blank">GitHub</a>.</p>
+
+<p>This is a link to <a href="02-headings.html">My Headings Page</a> (internal link).</p>
+
+<p>This is a link to <a href="03-paragraph.html">My Paragraph Page</a> (internal link).</p>
